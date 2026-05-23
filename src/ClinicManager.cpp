@@ -8,12 +8,13 @@ ClinicManager::ClinicManager() {
 }
 
 void ClinicManager::seedInitialData() {
-    patients.push_back(std::make_shared<Patient>(nextPatientId++, "John Doe", 34, "555-0199"));
-    patients.push_back(std::make_shared<Patient>(nextPatientId++, "Jane Smith", 29, "555-0143"));
+    patients.push_back(std::make_shared<Patient>(nextPatientId++, "Moeez Zobi", 34, "555-0199"));
+    patients.push_back(std::make_shared<Patient>(nextPatientId++, "Qirat", 32, "555-0143"));
+	patients.push_back(std::make_shared<Patient>(nextPatientId++, "Amir", 42, "555-0123"));
 
-    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Alice Rick", Specialization::GeneralMedicine, 75.00));
-    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Bob Gregory", Specialization::Cardiology, 150.00));
-    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Clara Oswald", Specialization::Pediatrics, 90.00));
+    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Jone Sekiro", Specialization::GeneralMedicine, 75.00));
+    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Freeman", Specialization::Cardiology, 150.00));
+    doctors.push_back(std::make_shared<Doctor>(nextDoctorId++, "Dr. Nazeem", Specialization::Pediatrics, 90.00));
 
     invoices.emplace_back(nextInvoiceId++, 101, "John Doe", 75.00, 45.50);
 }
